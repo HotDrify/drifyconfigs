@@ -5,8 +5,8 @@
     <img src="https://img.shields.io/github/last-commit/HotDrify/drifyconfigs?style=for-the-badge&logo=github&label=Last%20Update" alt="Last commit">
     <img src="https://img.shields.io/github/commit-activity/w/HotDrify/drifyconfigs?style=for-the-badge&logo=github&label=commits/week" alt="Commits">
   </p>
+  <p><b>⚠️ Nodes down at the moment - working on a quick fix.</b></p>
   <p><b>Auto checked XRay configs for Russia 🇷🇺</b></p>
-
   <p>
     <a href="https://github.com/HotDrify/drifyconfigs/blob/master/other/README_RU.MD">RU</a> | EN
   </p>
