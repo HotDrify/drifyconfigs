@@ -1,0 +1,71 @@
+new subs - new logs Wed Dec  2 06:00:00 MSK 2026
+> xray-knife subs fetch --all
+⚙️  03:00:01 Fetching from 32 enabled subscription(s) with 3 worker(s)...
+⚙️  03:00:01 [1/32] Fetching "#1" (https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt)
+⚙️  03:00:01 [2/32] Fetching "#2" (https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt)
+⚙️  03:00:01 [3/32] Fetching "#3" (https://raw.githubusercontent.com/yitong2333/proxy-minging/refs/heads/main/v2ray.txt)
+❌ 03:00:01 Failed to fetch subscription 2 (#2): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [4/32] Fetching "#4" (https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt)
+❌ 03:00:01 Failed to fetch subscription 3 (#3): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [5/32] Fetching "#5" (https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt)
+❌ 03:00:01 Failed to fetch subscription 1 (#1): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [6/32] Fetching "#6" (https://raw.githubusercontent.com/roosterkid/openproxylist/main/V2RAY_RAW.txt)
+❌ 03:00:01 Failed to fetch subscription 4 (#4): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [7/32] Fetching "#7" (https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt)
+❌ 03:00:01 Failed to fetch subscription 5 (#5): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [8/32] Fetching "#8" (https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt)
+❌ 03:00:01 Failed to fetch subscription 6 (#6): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [9/32] Fetching "#9" (https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/26.txt)
+❌ 03:00:01 Failed to fetch subscription 9 (#9): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [10/32] Fetching "#10" (https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/refs/heads/main/conf-week.txt)
+❌ 03:00:01 Failed to fetch subscription 7 (#7): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [11/32] Fetching "#11" (https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub1.txt)
+❌ 03:00:01 Failed to fetch subscription 8 (#8): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [12/32] Fetching "#12" (https://raw.githubusercontent.com/Epodonios/v2ray-configs/refs/heads/main/Sub2.txt)
+❌ 03:00:01 Failed to fetch subscription 12 (#12): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [13/32] Fetching "#13" (https://raw.githubusercontent.com/FSystem88/vless-keys/refs/heads/main/keys.txt)
+❌ 03:00:01 Failed to fetch subscription 10 (#10): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [14/32] Fetching "#14" (https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt)
+❌ 03:00:01 Failed to fetch subscription 11 (#11): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [15/32] Fetching "#15" (https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri)
+❌ 03:00:01 Failed to fetch subscription 14 (#14): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [16/32] Fetching "#16" (https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/23.txt)
+❌ 03:00:01 Failed to fetch subscription 13 (#13): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [17/32] Fetching "#17" (https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt)
+❌ 03:00:01 Failed to fetch subscription 15 (#15): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [18/32] Fetching "#18" (https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt)
+❌ 03:00:01 Failed to fetch subscription 17 (#17): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [19/32] Fetching "#19" (https://github.com/Epodonios/v2ray-configs/raw/main/All_Configs_Sub.txt)
+❌ 03:00:01 Failed to fetch subscription 16 (#16): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [20/32] Fetching "#20" (https://github.com/LalatinaHub/Mineral/raw/refs/heads/master/result/nodes)
+❌ 03:00:01 Failed to fetch subscription 18 (#18): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [21/32] Fetching "#21" (https://github.com/MhdiTaheri/V2rayCollector_Py/raw/refs/heads/main/sub/Mix/mix.txt)
+❌ 03:00:01 Failed to fetch subscription 20 (#20): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [22/32] Fetching "#22" (https://github.com/MhdiTaheri/V2rayCollector/raw/refs/heads/main/sub/mix)
+❌ 03:00:01 Failed to fetch subscription 19 (#19): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [23/32] Fetching "#23" (https://github.com/kort0881/vpn-vless-configs-russia/raw/refs/heads/main/output/vless.txt)
+❌ 03:00:01 Failed to fetch subscription 21 (#21): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [24/32] Fetching "#24" (https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/verified_configs.txt)
+❌ 03:00:01 Failed to fetch subscription 22 (#22): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [25/32] Fetching "#25" (https://github.com/luxxuria/harvester/raw/refs/heads/main/non_ru.txt)
+❌ 03:00:01 Failed to fetch subscription 23 (#23): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [26/32] Fetching "#26" (https://github.com/wlunlocker/vpn-configs/raw/refs/heads/main/blacklist_all.txt)
+❌ 03:00:01 Failed to fetch subscription 26 (#26): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [27/32] Fetching "#27" (https://github.com/Subzio/subzio/raw/refs/heads/main/WHITE_LIST_PROXY_COLLECTION.txt)
+❌ 03:00:01 Failed to fetch subscription 25 (#25): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [28/32] Fetching "#28" (https://github.com/FLAT447/v2ray-lists/raw/refs/heads/main/BLACK_FULL.txt)
+❌ 03:00:01 Failed to fetch subscription 24 (#24): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [29/32] Fetching "#29" (https://raw.githubusercontent.com/TuftyTech/ShellShift/subs/sub_all.txt)
+❌ 03:00:01 Failed to fetch subscription 29 (#29): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [30/32] Fetching "#30" (https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.1.txt)
+❌ 03:00:01 Failed to fetch subscription 30 (#30): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [31/32] Fetching "#31" (https://raw.githack.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt)
+❌ 03:00:01 Failed to fetch subscription 31 (#31): subscription request failed: DNS lookup failed
+⚙️  03:00:01 [32/32] Fetching "#32" (https://raw.githack.com/igareck/vpn-configs-for-russia/main/BLACK_SS%2BAll_RUS.txt)
+❌ 03:00:01 Failed to fetch subscription 32 (#32): subscription request failed: DNS lookup failed
+❌ 03:00:01 Failed to fetch subscription 27 (#27): subscription request failed: DNS lookup failed
+❌ 03:00:01 Failed to fetch subscription 28 (#28): subscription request failed: DNS lookup failed
+🎉 03:00:01 All done: 0 links fetched, 0 unique configs saved, 32 failed.
+⚠️  03:00:01 Nothing fetched; "configs.txt" was not updated and still holds the previous fetch.
+Error: 32 out of 32 subscriptions failed to fetch
+> xray-knife http --from-db -t 300 -d 3000 --speedtest --speedtest-timeout 10 -v
